@@ -1,2 +1,2 @@
-# gash
+# 🇬🇦 gash
 the gabon shell
